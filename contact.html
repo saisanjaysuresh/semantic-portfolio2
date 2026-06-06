@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Character encoding & viewport -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO: Page Title -->
+  <title>Contact — Saisanjay Suresh | Get in Touch</title>
+
+  <!-- SEO: Meta Description & Keywords -->
+  <meta name="description"
+    content="Get in touch with Saisanjay Suresh — Software Engineering student. Send a message for collaboration, project inquiries, or professional opportunities.">
+  <meta name="keywords"
+    content="Saisanjay Suresh, contact, software engineer, hire, collaborate, message, web developer">
+  <meta name="author" content="Saisanjay Suresh">
+
+  <!-- SEO: Open Graph Tags -->
+  <meta property="og:title" content="Contact — Saisanjay Suresh | Get in Touch">
+  <meta property="og:description"
+    content="Reach out to Saisanjay Suresh for collaboration, project inquiries, or professional opportunities.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sanji-portfolio.com/contact.html">
+  <meta property="og:image" content="https://sanji-portfolio.com/assets/og-image.png">
+  <meta property="og:locale" content="en_US">
+
+  <!-- SEO: Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact — Saisanjay Suresh | Get in Touch">
+  <meta name="twitter:description"
+    content="Reach out to Saisanjay Suresh for collaboration, project inquiries, or professional opportunities.">
+
+  <!-- SEO: Canonical URL -->
+  <link rel="canonical" href="https://sanji-portfolio.com/contact.html">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Additional form validation styles (inline for field errors) -->
+  <style>
+    .field-error {
+      border-color: var(--color-error) !important;
+      box-shadow: 0 0 0 4px hsla(0, 84%, 60%, .12) !important;
+    }
+
+    .field-error-message {
+      display: block;
+      margin-top: var(--space-2);
+      font-size: var(--font-size-xs);
+      font-weight: 500;
+      color: var(--color-error);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Accessibility: Skip to main content link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header" role="banner">
+    <div class="header-container">
+      <a href="index.html" class="brand" aria-label="Saisanjay Suresh — Home">
+        <span class="brand-icon" aria-hidden="true">S</span>
+        <span>Saisanjay Suresh</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Primary navigation">
+        <ul class="main-nav-list" role="list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Theme Toggle -->
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light/dark theme">
+        <!-- Sun icon (visible in dark mode) -->
+        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <!-- Moon icon (visible in light mode) -->
+        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+
+      <div class="nav-overlay" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main id="main-content" class="site-main" role="main">
+
+    <!-- Page Hero -->
+    <section class="page-hero" aria-labelledby="contact-heading">
+      <div class="container">
+        <nav aria-label="Breadcrumb" class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumb-sep" aria-hidden="true">/</span>
+          <span aria-current="page">Contact</span>
+        </nav>
+        <h1 id="contact-heading">Get in Touch</h1>
+        <p>Have a question, project idea, or opportunity? I'd love to hear from you.</p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" aria-labelledby="contact-form-heading">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Left Column: Contact Info -->
+          <div class="contact-info reveal">
+            <h2 id="contact-form-heading">Let's Connect</h2>
+            <p>
+              Whether you have a project in mind, want to collaborate, or just want
+              to say hello — feel free to reach out. I'm always open to discussing
+              new opportunities and ideas.
+            </p>
+
+            <!-- Contact Details -->
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">📧</div>
+              <div class="contact-detail-text">
+                <strong>Email</strong>
+                <span>saisanjaysuresh@gmail.com</span>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">📍</div>
+              <div class="contact-detail-text">
+                <strong>Location</strong>
+                <span>Vellore</span>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">💼</div>
+              <div class="contact-detail-text">
+                <strong>Availability</strong>
+                <span>Open to internships &amp; freelance work</span>
+              </div>
+            </div>
+
+            <!-- Aside: Response Time -->
+            <aside aria-label="Response information">
+              <div class="info-card">
+                <div class="info-card-icon" aria-hidden="true">⏱️</div>
+                <h3>Quick Response</h3>
+                <p>
+                  I typically respond within 24–48 hours. For urgent inquiries,
+                  please mention it in the subject line.
+                </p>
+              </div>
+            </aside>
+          </div>
+
+          <!-- Right Column: Contact Form -->
+          <div class="contact-form-wrapper reveal">
+            <form id="contact-form" novalidate aria-label="Contact form">
+              <!-- Full Name -->
+              <div class="form-group">
+                <label for="name">
+                  Full Name <span class="required" aria-label="required">*</span>
+                </label>
+                <input type="text" id="name" name="name" class="form-control" placeholder="Enter your full name"
+                  required autocomplete="name" aria-required="true">
+              </div>
+
+              <!-- Email Address -->
+              <div class="form-group">
+                <label for="email">
+                  Email Address <span class="required" aria-label="required">*</span>
+                </label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="Enter your email address"
+                  required autocomplete="email" aria-required="true">
+              </div>
+
+              <!-- Subject -->
+              <div class="form-group">
+                <label for="subject">
+                  Subject <span class="required" aria-label="required">*</span>
+                </label>
+                <input type="text" id="subject" name="subject" class="form-control" placeholder="What is this about?"
+                  required aria-required="true">
+              </div>
+
+              <!-- Message -->
+              <div class="form-group">
+                <label for="message">
+                  Message <span class="required" aria-label="required">*</span>
+                </label>
+                <textarea id="message" name="message" class="form-control" placeholder="Write your message here…"
+                  rows="6" required aria-required="true"></textarea>
+              </div>
+
+              <!-- Submit Button -->
+              <div class="form-submit">
+                <button type="submit" class="btn btn-primary" id="submit-btn">
+                  Send Message <span class="icon-arrow" aria-hidden="true">→</span>
+                </button>
+              </div>
+
+              <!-- Form Message (populated by JS) -->
+              <div class="form-message" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" aria-label="Saisanjay Suresh — Home">
+            <span class="brand-icon" aria-hidden="true">S</span>
+            <span>Saisanjay Suresh</span>
+          </a>
+          <p>
+            Passionate Software Engineering student focused on web development,
+            cloud technologies, and building real-world digital solutions.
+          </p>
+        </div>
+
+        <nav aria-label="Footer navigation">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h3 class="footer-heading">Connect</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="mailto:sanji@example.com">Email</a></li>
+            <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Saisanjay Suresh. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

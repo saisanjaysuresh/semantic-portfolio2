@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Character encoding & viewport -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO: Page Title -->
+  <title>Projects — Saisanjay Suresh | Software Engineering Portfolio</title>
+
+  <!-- SEO: Meta Description & Keywords -->
+  <meta name="description" content="Explore Saisanjay Suresh's project portfolio — featuring Mojo Cafe Website, Star Pizza Website, and Cricket Tournament Live Scoring System.">
+  <meta name="keywords" content="Saisanjay Suresh, projects, portfolio, Mojo Cafe, Star Pizza, Cricket Scoring, web development, software engineering">
+  <meta name="author" content="Saisanjay Suresh">
+
+  <!-- SEO: Open Graph Tags -->
+  <meta property="og:title" content="Projects — Saisanjay Suresh | Software Engineering Portfolio">
+  <meta property="og:description" content="Browse through Saisanjay Suresh's featured web development and software engineering projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sanji-portfolio.com/projects.html">
+  <meta property="og:image" content="https://sanji-portfolio.com/assets/og-image.png">
+  <meta property="og:locale" content="en_US">
+
+  <!-- SEO: Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projects — Saisanjay Suresh | Software Engineering Portfolio">
+  <meta name="twitter:description" content="Browse through Saisanjay Suresh's featured web development and software engineering projects.">
+
+  <!-- SEO: Canonical URL -->
+  <link rel="canonical" href="https://sanji-portfolio.com/projects.html">
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- Accessibility: Skip to main content link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header" role="banner">
+    <div class="header-container">
+      <a href="index.html" class="brand" aria-label="Saisanjay Suresh — Home">
+        <span class="brand-icon" aria-hidden="true">S</span>
+        <span>Saisanjay Suresh</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="main-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Primary navigation">
+        <ul class="main-nav-list" role="list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link" aria-current="page">Projects</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Theme Toggle -->
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle light/dark theme">
+        <!-- Sun icon (visible in dark mode) -->
+        <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <!-- Moon icon (visible in light mode) -->
+        <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+
+      <div class="nav-overlay" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main id="main-content" class="site-main" role="main">
+
+    <!-- Page Hero -->
+    <section class="page-hero" aria-labelledby="projects-heading">
+      <div class="container">
+        <nav aria-label="Breadcrumb" class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="breadcrumb-sep" aria-hidden="true">/</span>
+          <span aria-current="page">Projects</span>
+        </nav>
+        <h1 id="projects-heading">My Projects</h1>
+        <p>A showcase of my recent work — from business websites to live scoring platforms.</p>
+      </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="section" aria-labelledby="featured-projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Portfolio</span>
+          <h2 id="featured-projects-heading">Featured Projects</h2>
+          <p>Each project represents a unique challenge solved with modern web technologies.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Project 1: Mojo Cafe Website -->
+          <article class="project-card reveal" aria-labelledby="project-mojo-cafe">
+            <div class="project-card-image">
+              <img
+                src="assets/mojocafe.png"
+                alt="Screenshot of Mojo Cafe website showing a warm, inviting homepage with café imagery and modern navigation"
+                loading="lazy"
+                width="640"
+                height="400"
+              >
+            </div>
+            <div class="project-card-body">
+              <h3 id="project-mojo-cafe">Mojo Cafe Website</h3>
+              <p>
+                Modern business website developed for a café with responsive design
+                and user-friendly interface. Features an inviting layout that showcases
+                the café's atmosphere and menu offerings.
+              </p>
+              <div class="project-tech-stack" aria-label="Technology stack for Mojo Cafe">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Responsive Design</span>
+              </div>
+              <a href="https://mojocaferooftop.web.app" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer" aria-label="View Mojo Cafe project (opens in new tab)">
+                View Project <span class="icon-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: Star Pizza Website -->
+          <article class="project-card reveal" aria-labelledby="project-star-pizza">
+            <div class="project-card-image">
+              <img
+                src="assets/starpizza.png"
+                alt="Screenshot of Star Pizza restaurant website featuring a vibrant hero section with pizza imagery and menu layout"
+                loading="lazy"
+                width="640"
+                height="400"
+              >
+            </div>
+            <div class="project-card-body">
+              <h3 id="project-star-pizza">Star Pizza Website</h3>
+              <p>
+                Restaurant website featuring menu presentation and modern customer
+                experience. Designed with a focus on visual appeal and easy navigation
+                to enhance online engagement.
+              </p>
+              <div class="project-tech-stack" aria-label="Technology stack for Star Pizza">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">UI/UX Design</span>
+              </div>
+              <a href="https://starpizzawalajapet.web.app" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer" aria-label="View Star Pizza project (opens in new tab)">
+                View Project <span class="icon-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: Cricket Tournament Live Scoring System -->
+          <article class="project-card reveal" aria-labelledby="project-cricket">
+            <div class="project-card-image">
+              <img
+                src="assets/cricket.png"
+                alt="Screenshot of Cricket Tournament Live Scoring System dashboard showing real-time match scores and tournament statistics"
+                loading="lazy"
+                width="640"
+                height="400"
+              >
+            </div>
+            <div class="project-card-body">
+              <h3 id="project-cricket">Cricket Tournament Live Scoring</h3>
+              <p>
+                Live scoring platform developed to provide real-time tournament
+                updates and participant engagement. Features dynamic score updates,
+                match statistics, and an intuitive dashboard interface.
+              </p>
+              <div class="project-tech-stack" aria-label="Technology stack for Cricket Scoring System">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Real-Time Data</span>
+              </div>
+              <a href="https://hunters-cricket-tournament.web.app" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer" aria-label="View Cricket Tournament Scoring project (opens in new tab)">
+                View Project <span class="icon-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section section-alt" aria-labelledby="cta-heading">
+      <div class="container text-center reveal">
+        <span class="section-label">Interested?</span>
+        <h2 id="cta-heading" class="cta-title">
+          Let's Work Together
+        </h2>
+        <p class="cta-subtitle">
+          Have a project in mind or want to collaborate? I'd love to hear from you.
+        </p>
+        <a href="contact.html" class="btn btn-primary" aria-label="Contact me for collaboration">
+          Get in Touch <span class="icon-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand" aria-label="Saisanjay Suresh — Home">
+            <span class="brand-icon" aria-hidden="true">S</span>
+            <span>Saisanjay Suresh</span>
+          </a>
+          <p>
+            Passionate Software Engineering student focused on web development,
+            cloud technologies, and building real-world digital solutions.
+          </p>
+        </div>
+
+        <nav aria-label="Footer navigation">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h3 class="footer-heading">Connect</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="mailto:sanji@example.com">Email</a></li>
+            <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Saisanjay Suresh. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
